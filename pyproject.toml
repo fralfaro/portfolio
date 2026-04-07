@@ -1,13 +1,30 @@
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+
 [tool.poetry]
 name = "docs"
 version = "0.1.0"
-description = "mkdocs - courses"
+description = "MkDocs course documentation site"
 authors = ["Francisco Alfaro <francisco.alfaro.496@gmail.com>"]
 license = "MIT"
 readme = "README.md"
+homepage = "https://github.com/fralfaro/docs"
+repository = "https://github.com/fralfaro/docs"
+keywords = ["mkdocs", "documentation", "courses"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Education",
+    "Topic :: Documentation",
+]
 
 [tool.poetry.dependencies]
-python = "^3.8"
-mkdocs-material = "^8.2.15"
+python = "^3.12"
+mkdocs-material = "^9.5"          # 8.x es muy antigua, última estable es 9.x
 neoteroi-mkdocs = "^1.0.4"
 mkdocs-dracula-theme = "^1.0.5"
+
+[tool.poetry.group.dev.dependencies]
+mkdocs = "^1.6"                   # control explícito de la versión base
+pre-commit = "^3.7"

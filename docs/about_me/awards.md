@@ -6,6 +6,21 @@
   <h3 style="color: white; margin-top: 0;">Honors & Awards</h3>
 
   <p>
+<img src="../../images/about_me/usm.png" alt="Smiley face image"
+style="float:left; width:65px; height:52px;">
+<span style="vertical-align:bottom">
+&nbsp <strong>  UTFSM </strong> <br>
+&nbsp Valparaiso, 2011-2026 <br>
+</span>
+</p>
+
+Scholarship: PhD (2026) · Master's (2017) · Bachelor's (2011)  
+Award: Best Graduate — Class of 2011 (Statistics Area)  
+Recognition: Honor Roll
+
+<hr size="30">
+
+  <p>
 <img src="../../images/about_me/conicyt.png" alt="Smiley face image"
 style="float:left; width:65px; height:52px;">
 <span style="vertical-align:bottom">
@@ -17,20 +32,6 @@ style="float:left; width:65px; height:52px;">
 National Master's Scholarship
 <hr size="30">
 
-<p>
-<img src="../../images/about_me/usm.png" alt="Smiley face image"
-style="float:left; width:65px; height:65px;">
-<span style="vertical-align:bottom">
-&nbsp <strong>  UTFSM </strong> <br>
-&nbsp Valparaiso, 2011 - 2016<br><br>
-</span>
-</p>
-
-Award: Best student (Class of 2011), Award: Best student (Statistic Area),<br>
-Honors: Honor Roll, Scholarship: Academic Excellence
-
-
-<hr size="30">
 
 
 
@@ -71,7 +72,7 @@ style="float:left; width:65px; height:65px;">
 </p>
 
 
-Award: Best Scientist
+Recognition: Best Scientist
 
   </div>
   <div class="card">
@@ -115,18 +116,21 @@ style="float:left; width:91px; height:91px;">
 </p>
 
 
+
+
 <hr size="30">
 
 
 <p>
-<img src="../../images/about_me/pythonchile.png" alt="Smiley face image"
-style="float:left; width:91px; height:91px;">
+<img src="../../images/about_me/soche.png" alt="Smiley face image"
+style="float:left; width:91px; height:65px;">
 <span style="vertical-align:bottom">
-&nbsp <strong> Coordination</strong> <br>
-&nbsp Python Chile <br>
-&nbsp 2022 
+&nbsp <strong> Partner</strong> <br>
+&nbsp SOCHE <br>
+&nbsp 2022
 </span>
 </p>
+
 
 <hr size="30">
 
@@ -140,7 +144,6 @@ style="float:left; width:91px; height:65px;">
 &nbsp 2022
 </span>
 </p>
-
 
 
   </div>

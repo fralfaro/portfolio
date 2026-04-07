@@ -24,10 +24,8 @@
 This repository serves as a hub for various Cheat Sheets related to 
 the field of Data Science (with Python and R). What sets these Cheat Sheets apart is their 
 multidimensional approach to enhancing the learning experience. 
-Each Cheat Sheet is made available in three distinct formats: PDF, Streamlit, and Google Colab. <br><br>
+Each Cheat Sheet is made available in three distinct formats: PDF, Streamlit, and Google Colab. 
 
-This threefold approach to guarantee that learners can interact with the content in 
-a manner that aligns with their preferences and learning style. <br><br>
 
 <blockquote style="margin: 10px 0 0 0; padding-left: 15px; border-left: 4px solid #ccc; font-style: italic;">
         <strong>Note:</strong> You can find the repository at the following link: 
@@ -36,7 +34,7 @@ a manner that aligns with their preferences and learning style. <br><br>
 </p>
 
   </div>  <div class="card">
-     <h3 style="margin-top: 0;"><a href="https://github.com/fralfaro/Github-Intro" target="_blank" style="text-decoration: none; ">Cybersecurity and Data Protection Laws</h3>
+     <h3 style="margin-top: 0;"><a href="https://github.com/fralfaro/st_leyes" target="_blank" style="text-decoration: none; ">Tech Law & Policy</h3>
 
 <p>
   <a href="https://github.com/fralfaro/st_leyes">
@@ -50,15 +48,16 @@ a manner that aligns with their preferences and learning style. <br><br>
   </span>
 </p>
 
-The goal of this project is to present, through an interactive Streamlit application, the key articles of the Cybersecurity Framework Law and the Personal Data Protection Law, along with clear summaries and practical exercises, so users can learn dynamically.  <br><br>
+The goal of this project is to present, through an interactive Streamlit application, the key articles of the Cybersecurity Framework Law and the Personal Data Protection Law, along with clear summaries and practical exercises, so users can learn dynamically.  
+
+<br><br>
 
 
-<ul>
-<li>You can access the interactive web application at the following link: <a href="https://leyes-datos-chile.streamlit.app/" target="_blank">App</a>.
-</li>
-<li>The project source code is available on the official repository: <a href="https://github.com/fralfaro/st_leyes" target="_blank">GitHub</a>.
-</li>
-</ul>
+<blockquote style="margin: 10px 0 0 0; padding-left: 15px; border-left: 4px solid #ccc; font-style: italic;">
+        <strong>Note:</strong> You can find the repository at the following link: 
+        <a href="https://github.com/fralfaro/st_leyes" target="_blank">fralfaro/DS-Cheat-Sheets</a>.
+      </blockquote>
+</p>
 
 
 
