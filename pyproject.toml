@@ -1,30 +1,34 @@
-[build-system]
-requires = ["poetry-core>=1.0.0"]
-build-backend = "poetry.core.masonry.api"
-
-
-[tool.poetry]
+[project]
 name = "docs"
 version = "0.1.0"
 description = "MkDocs course documentation site"
-authors = ["Francisco Alfaro <francisco.alfaro.496@gmail.com>"]
-license = "MIT"
 readme = "README.md"
-homepage = "https://github.com/fralfaro/docs"
-repository = "https://github.com/fralfaro/docs"
+requires-python = ">=3.12"
+authors = [
+    { name = "Francisco Alfaro", email = "francisco.alfaro.496@gmail.com" },
+]
+license = { text = "MIT" }
 keywords = ["mkdocs", "documentation", "courses"]
 classifiers = [
     "Development Status :: 3 - Alpha",
     "Intended Audience :: Education",
     "Topic :: Documentation",
 ]
+dependencies = [
+    "mkdocs-material>=9.5,<10",
+    "neoteroi-mkdocs>=1.0.4,<2",
+    "mkdocs-dracula-theme>=1.0.5,<2",
+]
 
-[tool.poetry.dependencies]
-python = "^3.12"
-mkdocs-material = "^9.5"          # 8.x es muy antigua, última estable es 9.x
-neoteroi-mkdocs = "^1.0.4"
-mkdocs-dracula-theme = "^1.0.5"
+[project.urls]
+Homepage = "https://github.com/fralfaro/docs"
+Repository = "https://github.com/fralfaro/docs"
 
-[tool.poetry.group.dev.dependencies]
-mkdocs = "^1.6"                   # control explícito de la versión base
-pre-commit = "^3.7"
+[dependency-groups]
+dev = [
+    "mkdocs>=1.6,<2",
+    "pre-commit>=3.7,<4",
+]
+
+[tool.uv]
+package = false
