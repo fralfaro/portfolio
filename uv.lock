@@ -326,6 +326,7 @@ name = "docs"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
+    { name = "mkdocs-dracula-theme" },
     { name = "mkdocs-jupyter" },
     { name = "mkdocs-material" },
     { name = "neoteroi-mkdocs" },
@@ -339,6 +340,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
+    { name = "mkdocs-dracula-theme", specifier = ">=1.0.9" },
     { name = "mkdocs-jupyter", specifier = ">=0.25,<1" },
     { name = "mkdocs-material", specifier = ">=9.5,<10" },
     { name = "neoteroi-mkdocs", specifier = ">=1.0.4,<2" },
@@ -788,6 +790,18 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/bc/c6/bbd4f061bd16b378247f12953ffcb04786a618ce5e904b8c5a01a0309061/mkdocs-1.6.1.tar.gz", hash = "sha256:7b432f01d928c084353ab39c57282f29f92136665bdd6abf7c1ec8d822ef86f2", size = 3889159, upload-time = "2024-08-30T12:24:06.899Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/22/5b/dbc6a8cddc9cfa9c4971d59fb12bb8d42e161b7e7f8cc89e49137c5b279c/mkdocs-1.6.1-py3-none-any.whl", hash = "sha256:db91759624d1647f3f34aa0c3f327dd2601beae39a366d6e064c03468d35c20e", size = 3864451, upload-time = "2024-08-30T12:24:05.054Z" },
+]
+
+[[package]]
+name = "mkdocs-dracula-theme"
+version = "1.0.9"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "mkdocs" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/ad/fa/7c2f9e95dd129a05e40e1e4dec06824d242bc8c13e20ae8adbf7384e61c0/mkdocs_dracula_theme-1.0.9.tar.gz", hash = "sha256:8596670e8a8f72c27b89026bfb1885424ecee5d54130a617e651e27920338e21", size = 458690, upload-time = "2026-03-10T02:53:52.068Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/34/3b/b71d95055128a0049b426b85f8ca877919f914b6381c02f816bebed8e70e/mkdocs_dracula_theme-1.0.9-py3-none-any.whl", hash = "sha256:f7d6ad0521041f49e32d454b1d8158695bb833e53d679a12f5dd7cef13738f07", size = 465260, upload-time = "2026-03-10T02:53:50.099Z" },
 ]
 
 [[package]]

@@ -18,6 +18,7 @@ dependencies = [
     "mkdocs-material>=9.5,<10",
     "mkdocs-jupyter>=0.25,<1",
     "neoteroi-mkdocs>=1.0.4,<2",
+    "mkdocs-dracula-theme>=1.0.9",
 ]
 
 [project.urls]
