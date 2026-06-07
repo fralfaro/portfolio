@@ -1,81 +1,40 @@
 ## Students
 
-
 <div class="card-grid">
 
   <div class="card">
-   <p>
-<a href="">
-    <img src="../../images/research/hat.png" alt="Graduation cap image"
-    style="float:left; width:90px; height:70px;">
-</a>
-<span style="vertical-align:bottom">
-<a href="">&nbsp Livora: An Intelligent Platform for Real Estate Search</a>
-<br><small>&nbsp Maximiliano Pozo, Bastián Flores, <br> &nbsp  David González, Nicolás Nazar · 2025</small>
-</span> <br>
-</p>
+    <h3>Student Projects</h3>
 
-<ul>
-<li>Bachelor's Degree, UTFSM.</li>
-<li>Professor: Jocelyn Tapia, Patricio Olivares. </li>
-<li>Co-Adviser: Francisco Alfaro.</li>
+    <div class="profile-list">
+      <article class="profile-item">
+        <img src="../../images/research/hat.png" alt="Graduation cap icon">
+        <div>
+          <h4>Livora: An Intelligent Platform for Real Estate Search</h4>
+          <p class="profile-meta">Maximiliano Pozo, Bastián Flores, David González, Nicolás Nazar · 2025</p>
+          <p>Bachelor's Degree project at UTFSM. Professors: Jocelyn Tapia and Patricio Olivares. Co-adviser: Francisco Alfaro.</p>
+        </div>
+      </article>
 
-</ul>
+      <article class="profile-item">
+        <img src="../../images/research/hat.png" alt="Graduation cap icon">
+        <div>
+          <h4>House Valuation in Montevideo Using ML Models</h4>
+          <p class="profile-meta">Felipe Renom, Verónica Suárez, Natalia Ripa · 2025</p>
+          <p>Master's Degree project at Universidad de Montevideo. Professor: Nicolás Bene. Co-adviser: Francisco Alfaro.</p>
+        </div>
+      </article>
 
-
-
-  </div>
-
-
-
-  <div class="card">
-   <p>
-<a href="">
-    <img src="../../images/research/hat.png" alt="Graduation cap image"
-    style="float:left; width:90px; height:70px;">
-</a>
-<span style="vertical-align:bottom">
-<a href="">&nbsp House Valuation in Montevideo Using ML Models</a>
-<br><small>&nbsp Felipe Renom, Verónica Suárez,<br> &nbsp Natalia Ripa · 2025</small>
-</span> <br>
-</p>
-
-<ul>
-<li>Master's Degree, Universidad de Montevideo.</li>
-<li>Professor: Nicolás Bene. </li>
-<li>Co-Adviser: Francisco Alfaro.</li>
-
-</ul>
-
-
-
-  </div>
-
-<div class="card">
-
-<p>
-<a href="https://github.com/fralfaro/portfolio/blob/main/docs/files/students/memoria_juan.pdf">
-    <img src="../../images/research/hat.png" alt="Smiley face image"
-style="float:left; width:90px; height:70px;">
-</a>
-<span style="vertical-align:bottom">
-<a href="">&nbsp Prediction and Classification of Bank Benefit Outcomes</a>
-<br><small>&nbsp Juan Briceño · 2022</small> <br>
-</span> <br>
-</p>
-
-<ul>
-<li>Bachelor's Degree, UTFSM.</li>
-<li> Professor: Julio Deride.</li>
-<li> Co-Adviser: Francisco Alfaro.</li>
-
-</ul>
-
-
-
+      <article class="profile-item">
+        <a href="https://github.com/fralfaro/portfolio/blob/main/docs/files/students/memoria_juan.pdf" aria-label="Student thesis document">
+          <img src="../../images/research/hat.png" alt="Graduation cap icon">
+        </a>
+        <div>
+          <h4>Prediction and Classification of Bank Benefit Outcomes</h4>
+          <p class="profile-meta">Juan Briceño · 2022</p>
+          <p>Bachelor's Degree project at UTFSM. Professor: Julio Deride. Co-adviser: Francisco Alfaro.</p>
+        </div>
+      </article>
     </div>
+  </div>
 
 </div>
-
-
-
