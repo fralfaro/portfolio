@@ -7,7 +7,7 @@
 
     <div class="profile-list">
       <article class="profile-item">
-        <a href="https://github.com/fralfaro/portfolio/blob/main/docs/files/education/magister.pdf" aria-label="Doctorate document">
+        <a href="https://github.com/fralfaro/portfolio/blob/main/docs/files/education/notas_doctorado.pdf" aria-label="Doctorate transcript">
           <img src="../../images/about_me/usm.png" alt="UTFSM logo">
         </a>
         <div>
@@ -46,7 +46,9 @@
 
     <div class="profile-list">
       <article class="profile-item">
-        <img src="../../images/about_me/usm.png" alt="UTFSM logo">
+        <a href="https://github.com/fralfaro/portfolio/blob/main/docs/files/education/diplomado1.pdf" aria-label="University teaching diploma">
+          <img src="../../images/about_me/usm.png" alt="UTFSM logo">
+        </a>
         <div>
           <h4>University Teaching</h4>
           <p class="profile-meta">UTFSM · 2025</p>
@@ -55,7 +57,9 @@
       </article>
 
       <article class="profile-item">
-        <img src="../../images/about_me/uchile.gif" alt="Universidad de Chile logo">
+        <a href="https://github.com/fralfaro/portfolio/blob/main/docs/files/education/diplomado2.pdf" aria-label="Workforce training diploma">
+          <img src="../../images/about_me/uchile.gif" alt="Universidad de Chile logo">
+        </a>
         <div>
           <h4>Pedagogy and Assessment in Workforce Training</h4>
           <p class="profile-meta">Universidad de Chile · 2025</p>
@@ -64,7 +68,9 @@
       </article>
 
       <article class="profile-item">
-        <img src="../../images/about_me/logo-sence.png" alt="SENCE logo">
+        <a href="https://github.com/fralfaro/portfolio/blob/main/docs/files/education/CertificadoREUF.pdf" aria-label="REUF facilitator certificate">
+          <img src="../../images/about_me/logo-sence.png" alt="SENCE logo">
+        </a>
         <div>
           <h4>Facilitator: PF1148 & PF1145</h4>
           <p class="profile-meta">REUF SENCE · 2025</p>
