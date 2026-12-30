@@ -54,7 +54,7 @@
   </div>
 
   <div class="card">
-    <h3 style="color: white; margin-top: 0;">Volunteering & Community</h3>
+    <h3 style="color: white; margin-top: 0;">Community</h3>
 
     <div class="profile-list">
       <article class="profile-item">

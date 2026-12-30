@@ -42,7 +42,7 @@
   </div>
 
   <div class="card">
-    <h3 style="color: white; margin-top: 0;">Teaching & Professional Credentials</h3>
+    <h3 style="color: white; margin-top: 0;">Credentials</h3>
 
     <div class="profile-list">
       <article class="profile-item">
@@ -81,7 +81,7 @@
 <div class="card-grid">
 
   <div class="card">
-    <h3 style="color: white; margin-top: 0;">Cloud, Data & Engineering</h3>
+    <h3 style="color: white; margin-top: 0;">Cloud</h3>
 
     <div class="profile-list compact">
       <article class="profile-item">
@@ -98,7 +98,7 @@
         <div>
           <h4>Databricks</h4>
           <p class="profile-meta">Online Certifications</p>
-          <p>Generative AI Fundamentals and Lakehouse Fundamentals.</p>
+          <p>Databricks Fundamentals, Generative AI Fundamentals, AI Agent Fundamentals</p>
         </div>
       </article>
 
@@ -114,7 +114,7 @@
   </div>
 
   <div class="card">
-    <h3 style="color: white; margin-top: 0;">AI, Teaching & Software</h3>
+    <h3 style="color: white; margin-top: 0;">MOOC</h3>
 
     <div class="profile-list compact">
       <article class="profile-item">
@@ -170,7 +170,7 @@
   </div>
 
   <div class="card">
-    <h3 style="color: white; margin-top: 0;">Cloud, DevOps & Tools</h3>
+    <h3 style="color: white; margin-top: 0;">Cloud & Tools</h3>
 
     <div class="icon-grid">
       <img src="../../images/about_me/google.png" alt="Google Cloud" title="Google Cloud">

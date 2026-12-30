@@ -3,7 +3,7 @@
 <div class="card-grid">
 
   <div class="card">
-    <h3>Academic Talks & Workshops</h3>
+    <h3>Academic Talks</h3>
 
     <div class="profile-list compact">
       <article class="profile-item">
@@ -99,7 +99,7 @@
   </div>
 
   <div class="card">
-    <h3>Tech & Community Talks</h3>
+    <h3>Tech Talks</h3>
 
     <div class="profile-list compact">
       <article class="profile-item">

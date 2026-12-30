@@ -77,7 +77,7 @@
   </div>
 
   <div class="card">
-    <h3>Postgraduate Diplomas</h3>
+    <h3>Postgraduate </h3>
 
     <div class="profile-list">
       <article class="profile-item">
